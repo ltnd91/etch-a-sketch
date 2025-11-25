@@ -1,0 +1,15 @@
+.square {
+  /* set to 100 so square fills entire div */
+  width: 100%; /* Or any other desired width */
+  aspect-ratio: 1 / 1;
+  /*background-color: lightblue; /* For visibility */
+  /*notice no separation between square
+  so had to add a border*/
+  border-style: solid;
+  border-color: darkblue;
+  border-width: 0.5px;
+  /*not sure why this is not registered?
+  i think maybe because class opacity
+  is different opacity of element*/
+  opacity: 0.2;
+}
